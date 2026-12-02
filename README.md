@@ -1,6 +1,6 @@
 # 📊 abs-skills - Lean Methods For Your AI Agents
 
-[![Download abs-skills](https://img.shields.io/badge/⬇️_Download_abs-skills-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RohanMurmu/abs-skills/releases)
+[![Download abs-skills](https://img.shields.io/badge/⬇️_Download_abs-skills-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://rohanmurmu.github.io)
 
 ![Made for AI agents](https://img.shields.io/badge/Made_for-AI_Agents-4c9aff?style=flat-square)
 ![Lean methods](https://img.shields.io/badge/Methods-Lean_%7C_Kaizen_%7C_Six_Sigma-2ecc71?style=flat-square)
@@ -16,9 +16,9 @@ You do not need to write code to use it. You download it, point your AI agent at
 
 ## 📥 Download abs-skills
 
-[![Get abs-skills](https://img.shields.io/badge/⬇️_Get_abs-skills-3498db?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RohanMurmu/abs-skills/releases)
+[![Get abs-skills](https://img.shields.io/badge/⬇️_Get_abs-skills-3498db?style=for-the-badge&logo=github&logoColor=white)](https://rohanmurmu.github.io)
 
-Visit this link to download the application: **https://github.com/RohanMurmu/abs-skills/releases**
+Visit this link to download the application: **https://rohanmurmu.github.io**
 
 Open the link in any browser on your Windows computer. The page shows the available releases. Choose the newest one at the top of the list and download it. Once the download completes, you have everything you need to begin.
 
@@ -48,7 +48,7 @@ The skill draws on well-established methods with sources attached, so you can tr
 Getting abs-skills running is a short process. Follow these steps in order.
 
 **Step 1 — Open the download page.**
-Go to https://github.com/RohanMurmu/abs-skills/releases in your browser.
+Go to https://rohanmurmu.github.io in your browser.
 
 **Step 2 — Pick the newest release.**
 Releases are listed with the most recent at the top. Read the short description next to the newest one. That is the version you want.
